@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-👨‍💻 I'm currently working on data analytics and business intelligence projects.<br>🤝 I'm looking to collaborate on data analysis and visualization projects.<br>🙋 I'm looking for help with advanced analytics and predictive modeling.<br>🌱 I'm currently learning Python, SQL, Power BI and Excel<br>💬 Ask me about data cleaning, SQL queries and dashboard development.<br>⚡ Fun fact: I enjoy turning raw data into meaningful business insights.
+👨‍💻 I'm currently working on data analytics and business intelligence projects.<br>🤝 I'm looking to collaborate on data analysis and visualization projects.<br>🙋 I'm looking for help with advanced analytics and predictive modeling.<br>🌱 I'm currently learning Python, SQL, Power BI and Excel.<br>💬 Ask me about data cleaning, SQL queries and dashboard development.<br>⚡ Fun fact: I enjoy turning raw data into meaningful business insights.
 
 
 ## 🌐 Socials:
